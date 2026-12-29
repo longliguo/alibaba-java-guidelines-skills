@@ -1,23 +1,23 @@
 # 一、编程规约 · OOP 规约-推荐
 
-> 共 8 条（强制 0 / 推荐 8 / 参考 0）（本文件仅含【推荐】【参考】级条目）
-> 引用格式：`05/19`（文件号/条目号），同章其他条目依此类推
+> 共 8 条（强制 0 / 推荐 8 / 参考 0）
+> 引用示例 `05/19`（文件号/原条号） · [黄山版正文第 8–9 页](../assets/阿里巴巴Java开发手册（黄山版）.pdf#page=11)
 
 **19.【推荐】** 使用索引访问用 String 的 split 方法得到的数组时，需做最后一个分隔符后有无内容的检查，否则会有抛 IndexOutOfBoundsException 的风险。
 **说明：**
 ```java
 String str = "a,b,c,,";
-String [] ary = str.split(",");
-// 预期大于 3，结果 等于 3
+String[] ary = str.split(",");
+// 预期大于 3，结果等于 3
 System.out.println(ary.length);
 ```
 
 **20.【推荐】** 当一个类有多个构造方法，或者多个同名方法，这些方法应该按顺序放置在一起，便于阅读，此条规则优先于下一条。
 **正例：**
 ```java
-   public int method(int param);
-   protected double method(int param1, int param2);
-   private void method();
+public int method(int param);
+protected double method(int param1, int param2);
+private void method();
 ```
 
 **21.【推荐】** 类内方法定义的顺序依次是：公有方法或保护方法 > 私有方法 > getter / setter 方法。
@@ -27,11 +27,11 @@ System.out.println(ary.length);
 **反例：**
 ```java
 public Integer getData() {
-if (condition) {
-return this.data + 100;
-} else {
-return this.data - 100;
-}
+    if (condition) {
+        return this.data + 100;
+    } else {
+        return this.data - 100;
+    }
 }
 ```
 
@@ -39,8 +39,8 @@ return this.data - 100;
 **反例：**
 ```java
 String str = "start";
-for (int i = 0; i<100; i++) {
-str = str + "hello";
+for (int i = 0; i < 100; i++) {
+    str = str + "hello";
 }
 ```
 

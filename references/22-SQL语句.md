@@ -1,11 +1,11 @@
 # 五、MySQL 数据库 · SQL 语句
 
 > 共 13 条（强制 9 / 推荐 2 / 参考 2）
-> 引用格式：`22/1`（文件号/条目号），同章其他条目依此类推
+> 引用示例 `22/01`（文件号/原条号） · [黄山版正文第 34–35 页](../assets/阿里巴巴Java开发手册（黄山版）.pdf#page=37)
 
-**1.【强制】** 不要使用 count(列名) 或 count(常量) 来替代 count(*)，count(*) 是 SQL92 定义的标准统计行数的语法，跟数据库无关，跟 NULL 和非 NULL 无关。
+**1.【强制】** 不要使用 count(列名) 或 count(常量) 来替代 `count(*)`，`count(*)` 是 SQL92 定义的标准统计行数的语法，跟数据库无关，跟 NULL 和非 NULL 无关。
 
-**说明：** count(*) 会统计值为 NULL 的行，而 count(列名) 不会统计此列为 NULL 值的行。
+**说明：** `count(*)` 会统计值为 NULL 的行，而 count(列名) 不会统计此列为 NULL 值的行。
 
 **2.【强制】** count(distinct col) 计算该列除 NULL 之外的不重复行数，注意 count(distinct col1, col2) 如果其中一列全为 NULL，那么即使另一列有不同的值，也返回为 0。
 
@@ -72,8 +72,8 @@ Column 'name' in field list is ambiguous。
 **说明：**
 
 ```sql
-SELECT LENGTH("轻松工作"); --返回为 12
-SELECT CHARACTER_LENGTH("轻松工作"); --返回为 4
+SELECT LENGTH("轻松工作"); -- 返回为 12
+SELECT CHARACTER_LENGTH("轻松工作"); -- 返回为 4
 ```
 
 表情需要用 utf8mb4 来进行存储，注意它与 utf8 编码的区别。
