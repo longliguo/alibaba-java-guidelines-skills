@@ -14,27 +14,27 @@ npx skills add longliguo/alibaba-java-guidelines-skills
 
 默认安装到当前项目。在命令末尾加上 `-g` 可安装到当前用户的技能目录，供多个项目使用。
 
-## 使用
+## 使用示例
 
 可以直接描述任务，也可以在请求中指定 `alibaba-java-guidelines`。
 
 **审查改动**
 
 ```text
-用 alibaba-java-guidelines 审查当前 Git 改动，按文件和行号列出违反强制规约的地方。
+prompt：用 alibaba-java-guidelines 审查当前 Git 改动，按文件和行号列出违反强制规约的地方。
 推荐项单独列出，先不要修改代码。
 ```
 
 **编写代码**
 
 ```text
-参照现有订单模块，实现按创建时间分页查询订单的接口，补齐 MyBatis 映射和边界测试。
+prompt：参照现有订单模块，实现按创建时间分页查询订单的接口，补齐 MyBatis 映射和边界测试。
 ```
 
 **核对规约**
 
 ```text
-线程池必须显式传入七个参数吗？请给出手册依据，并区分团队约定和工程建议。
+prompt：线程池必须显式传入七个参数吗？请给出手册依据，并区分团队约定和工程建议。
 ```
 
 ## 审查示例
